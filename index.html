@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday ကိုကို့အသေးလေး ❤️</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- INTRO COVER -->
+<div class="intro" id="intro">
+    <button onclick="openSite()">Open Your Surprise 🎁</button>
+</div>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="your-music.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<!-- HERO SECTION -->
+<section class="hero hidden">
+    <h1>Happy Birthday, My Love ❤️</h1>
+    <p id="typeText"></p>
+</section>
+
+<!-- COUNTER SECTION -->
+<section class="counter-section hidden">
+    <h2>Our Journey 💕</h2>
+    <div class="counter">
+        <div><span id="years">0</span><p>Years</p></div>
+        <div><span id="months">0</span><p>Months</p></div>
+        <div><span id="days">0</span><p>Days</p></div>
+        <div><span id="hours">0</span><p>Hours</p></div>
+        <div><span id="minutes">0</span><p>Minutes</p></div>
+        <div><span id="seconds">0</span><p>Seconds</p></div>
+    </div>
+</section>
+
+<!-- PHOTO GALLERY -->
+<section class="gallery hidden">
+    <h2>Our Memories 📸</h2>
+    <div class="grid">
+        <img src="photo1.jpg" alt="Memory 1">
+        <img src="photo2.jpg" alt="Memory 2">
+        <img src="photo3.jpg" alt="Memory 3">
+        <img src="photo4.jpg" alt="Memory 4">
+        <img src="photo5.jpg" alt="Memory 5">
+    </div>
+</section>
+
+<!-- FINAL SURPRISE BUTTON -->
+<section class="final hidden">
+    <button onclick="showLove()">Click Final Surprise 💌</button>
+</section>
+
+<!-- LOVE LETTER MODAL -->
+<div class="modal" id="loveModal">
+    <div class="modal-content">
+        <h2>My Love 💖</h2>
+        <p>
+            Happy 23rd Birthday, my A Tay Lay (အသေးလေး) ❤️<br><br>
+            You are the most beautiful part of my life. Every moment with you feels like a dream. 
+            From the moment you came into my life, everything changed. <br><br>
+            You are not only just my girlfriend… you are my home, my peace, and my forever. 
+            No matter what happens, I promise I will always stand beside you. <br><br>
+            I love you more than words can explain 💖
+        </p>
+        <button onclick="closeModal()">Close</button>
+    </div>
+</div>
+
+<!-- FIREWORKS -->
+<canvas id="fireworks"></canvas>
+
+<!-- JavaScript Link -->
+<script src="script.js"></script>
+</body>
+</html>
