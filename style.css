@@ -231,3 +231,20 @@ h1 {
     opacity: 1;
     transform: translateY(0);
 }
+/* Apply the romantic font and spacing to your Burmese love letter text */
+.love-letter-text {
+  font-family: 'Noto Serif Myanmar', 'Poppins', serif;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #4a4a4a;
+  text-align: center;
+}
+
+/* Accent style for the English part inside the letter */
+.love-letter-text .english-accent {
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.6rem;
+  color: #ff4d6d;
+  display: block;
+  margin-top: 15px;
+}
