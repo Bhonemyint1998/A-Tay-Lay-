@@ -27,7 +27,7 @@ function openSite() {
 }
 
 /* TYPING TEXT EFFECT */
-const text = "Happy 23rd Birthday, A Tay Lay (အသေးလေး) ❤️ You are my happiness, my peace, and my forever. I love you so much. You are my forever and always ❤️";
+const text = "Happy 23rd Birthday Par, Ko Ko's A Tay Lay❤️ You are my happiness, my peace, and my forever. I love you so much. You are my forever and always ❤️";
 let i = 0;
 
 function typeEffect() {
